@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stephan Creator | Web Solutions</title>
+    <style>
+        :root { --gold: #d4af37; --darker: #0a0a0a; --glass: rgba(255, 255, 255, 0.03); }
+        body { font-family: 'Inter', sans-serif; background: var(--darker); color: white; margin: 0; line-height: 1.6; }
+        
+        /* Hero Section */
+        header { padding: 100px 20px; text-align: center; background: radial-gradient(circle at center, #1a1a1a 0%, var(--darker) 100%); }
+        .dev-badge { background: var(--gold); color: black; padding: 5px 15px; border-radius: 20px; font-size: 0.7rem; font-weight: 800; text-transform: uppercase; }
+        h1 { font-size: 2.5rem; margin: 20px 0 10px; letter-spacing: -1px; }
+        .subtitle { color: #888; max-width: 500px; margin: auto; font-size: 0.9rem; }
+
+        .container { max-width: 600px; margin: auto; padding: 20px; }
+
+        /* Section Styling */
+        h2 { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; color: var(--gold); margin-top: 40px; border-bottom: 1px solid #222; padding-bottom: 10px; }
+
+        /* Project Cards */
+        .project-card {
+            background: var(--glass);
+            border: 1px solid #222;
+            padding: 20px;
+            border-radius: 15px;
+            margin-bottom: 15px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            text-decoration: none;
+            color: white;
+            transition: 0.3s;
+        }
+        .project-card:active { background: rgba(212, 175, 55, 0.1); border-color: var(--gold); }
+        .project-info b { display: block; font-size: 1.1rem; }
+        .project-info span { font-size: 0.8rem; color: #666; }
+        .arrow { color: var(--gold); font-size: 1.2rem; }
+
+        /* Skill Pills */
+        .skills { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 15px; }
+        .pill { background: #1a1a1a; padding: 8px 15px; border-radius: 8px; border: 1px solid #333; font-size: 0.8rem; }
+
+        footer { text-align: center; padding: 60px 20px; font-size: 0.7rem; color: #444; letter-spacing: 2px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <span class="dev-badge">Verified Developer</span>
+        <h1>Stephan Creator</h1>
+        <p class="subtitle">Architecting digital storefronts and custom business hubs for Nairobi's leading brands.</p>
+    </header>
+
+    <div class="container">
+        
+        <h2>Featured Projects</h2>
+        
+        <a href="https://oloostephan488-creator.github.io/Street-thriftz/" class="project-card">
+            <div class="project-info">
+                <b>Steez Thrift Hub</b>
+                <span>E-commerce Redirection & Catalog</span>
+            </div>
+            <div class="arrow">→</div>
+        </a>
+
+        <a href="#" class="project-card">
+            <div class="project-info">
+                <b>Swankie Creations</b>
+                <span>Brand Identity & Link-in-Bio</span>
+            </div>
+            <div class="arrow">→</div>
+        </a>
+
+        <h2>Technical Expertise</h2>
+        <div class="skills">
+            <div class="pill">HTML5/CSS3</div>
+            <div class="pill">JavaScript</div>
+            <div class="pill">MS Access Databases</div>
+            <div class="pill">UI/UX Design</div>
+            <div class="pill">GitHub Hosting</div>
+        </div>
+
+        <h2>Get in Touch</h2>
+        <a href="https://wa.me/254117641510?text=Hi%20Stephan,%20I'm%20interested%20in%20a%20project" class="project-card" style="border-color: var(--gold);">
+            <div class="project-info">
+                <b>Start a Project</b>
+                <span>Available for freelance work</span>
+            </div>
+            <div class="arrow">💬</div>
+        </a>
+
+    </div>
+
+    <footer>
+        &copy; 2026 STEPHAN CREATOR • NAIROBI, KENYA
+    </footer>
+
+</body>
+</html>
